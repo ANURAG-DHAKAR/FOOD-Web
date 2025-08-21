@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="CSS/Style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KhuB KhAo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="#" class="logo"><span class="logo-color">KhuB</span>KhAo.</a>
+
+            <!-- Desktop Menu -->
+            <ul class="navlist flex gap-3">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contacts</a></li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a class="cart-icon" href="#">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">3</span>
+                </a>
+                <a href="#" class="btn">Sign In&nbsp;
+                    <i class="fa-solid fa-arrow-right-from-bracket" style="font-size: 1.1rem;"></i>
+                </a>
+                <a href="javascript:void(0);" class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <ul class="mobile-menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Contacts</a></li>
+            <a href="#" class="btn1">Sign In&nbsp;<i class="fa-solid fa-arrow-right-from-bracket" style="font-size: 1.1rem;"></i></a>
+        </ul>
+        <!--<div class="deck">
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+  </div>-->
+    </header>
+
+    <main>
+        <section>
+            <div class="hero-section">
+                <div class="content flex">
+                    <h1>Eenjoy Your Delicious <Span>Food</Span></h1>
+                    <p>
+                        Welcome to KhuB KhAo, where we serve the most delicious food in town.
+                    </p>
+                    <div>
+                        <a href="" class="btn">Order</a>
+                        <a href="" class="social-icon" ><i class="fa-brands fa-facebook"></i> </a>
+                        <a href="" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="" class="social-icon"><i class="fa-brands fa-google"></i></a>
+                    </div>
+                    <div class="IMG-container"><img src="IMG/delivery-boy-with-phone.png" alt=""></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+
+    <!-- JS for Hamburger Toggle -->
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const mobileMenu = document.querySelector(".mobile-menu");
+
+        hamburger.addEventListener("click", () => {
+            mobileMenu.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

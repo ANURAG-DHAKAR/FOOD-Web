@@ -1,0 +1,193 @@
+     @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+     @media screen and (max-width:780px) {
+
+         .btn,
+         .navlist {
+             display: none;
+         }
+
+         .hamburger {
+             display: block;
+         }
+     }
+
+     * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+         font-family: Verdana, Geneva, Tahoma, sans-serif;
+     }
+
+     :root {
+         --lead: #212121;
+         --gold: #F2BD12;
+         --eye-ball: #FFFDF7;
+         --hint-yellow: #FCF1CC;
+         --pure-white: #fff;
+     }
+     .logo-color{
+        color: black;
+     }
+
+     body {
+         background: var(--eye-ball);
+     }
+
+     .wrapper {
+         max-width: 1400px;
+         margin: auto;
+         padding-inline: 1.5rem;
+     }
+
+     a {
+         font-size: 1.1rem;
+         text-decoration: none;
+         color: var(--lead);
+     }
+
+     .flex {
+         display: flex;
+         align-items: center;
+     }
+
+     li {
+         list-style: none;
+     }
+
+     .between {
+         justify-content: space-between;
+     }
+
+     .gap-2 {
+         gap: 2rem;
+     }
+
+     .gap-3 {
+         gap: 3rem;
+     }
+
+     .navbar {
+         min-height: 14vh;
+     }
+
+     .logo {
+         font-size: 2rem;
+         font-weight: bold;
+         color: var(--gold);
+     }
+
+     .btn,
+     .btn1 {
+         display: inline-block;
+         padding: .9rem 2rem;
+         background: var(--gold);
+         border-radius: 1rem;
+         font-size: 1rem;
+         color: var(--pure-white);
+         box-shadow: grey 1px 3px 2px;
+         transition: .3s ease-in-out;
+     }
+
+     .btn:hover,
+     .btn1:hover {
+         background-color: rgb(65, 62, 62);
+     }
+
+     .cart-icon {
+         position: relative;
+         color: var(--lead);
+         font-size: 1.5rem;
+     }
+
+     .cart-icon .cart-value {
+         position: absolute;
+         top: 15px;
+         right: -10px;
+         font-size: .85rem;
+         width: 20px;
+         aspect-ratio: 1;
+         border-radius: 100vw;
+         background: var(--gold);
+         color: var(--pure-white);
+         text-align: center;
+         line-height: 20px;
+     }
+
+     .hamburger {
+         font-size: 1.7rem;
+         display: none;
+         cursor: pointer;
+     }
+
+     /* Mobile Menu */
+     .mobile-menu {
+         display: none;
+         flex-direction: column;
+         gap: 1rem;
+         padding: 1rem;
+         background: var(--pure-white);
+         border: .1rem solid var(--gold);
+         box-shadow: rgba(0, 0, 0, 0.24) 8px 8px 8px, rgba(0, 0, 0, 0.22) 8px 8px 8px;
+         transition: all.3s ease-in-out;
+     }
+
+     .mobile-menu.active {
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         align-items: center;
+         gap: 2rem;
+         position: absolute;
+         top: 20%;
+         left: 50%;
+         transform: translateX(-50%);
+         width: 20rem;
+         padding: 2rem;
+         border: 3px solid gold;
+         border-top-left-radius: 100px;
+         border-bottom-right-radius: 100px;
+         box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+     }
+     .hero-section{
+        min-height: calc(100vh -14vh);
+      
+
+     }
+     .content,.IMG-container{
+        flex: 1;
+     }
+     img{
+        max-width: 100%;
+        height:auto;
+        margin: auto;
+     }
+
+     /*   .deck {
+      position: relative;
+      width: 150px;
+      height: 100px;
+      margin: 50px auto;
+    }
+
+    .card {
+      width: 100%;
+      height: 100%;
+      background: tomato;
+      border-top-left-radius: 50px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      transition: transform 0.5s ease;
+      transform-origin: bottom left;  
+    
+
+    .deck:hover .card:nth-child(1) { transform: rotate(0deg); }
+    .deck:hover .card:nth-child(2) { transform: rotate(90deg); }
+    .deck:hover .card:nth-child(3) { transform: rotate(180deg); }
+    .deck:hover .card:nth-child(4) { transform: rotate(270deg); }
+
+    .card:nth-child(1) { background: #ff6b6b; }
+    .card:nth-child(2) { background: #4dabf7; }
+    .card:nth-child(3) { background: #51cf66; }
+    .card:nth-child(4) { background: #fcc419; }*/
